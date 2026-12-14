@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Administrasi Kesiswaan — SMA Negeri 1 Kamal</title>
+<meta name="theme-color" content="#4A78A8">
+<meta name="description" content="Aplikasi Administrasi Kesiswaan SMA Negeri 1 Kamal">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&display=swap">
+<link rel="stylesheet" href="css/tw.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<div id="app"></div>
+<noscript>Aplikasi ini memerlukan JavaScript.</noscript>
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/routes.js"></script>
+<script src="js/pages/auth.js"></script>
+<script src="js/legacy.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/pages/admin-a.js"></script>
+<script src="js/pages/admin-b.js"></script>
+<script src="js/pages/admin-c.js"></script>
+<script src="js/pages/admin-d.js"></script>
+<script src="js/bukuinduk.js"></script>
+<script src="js/pages/admin-e.js"></script>
+<script src="js/pages/admin-f.js"></script>
+<script src="js/pages/admin-g.js"></script>
+<script src="js/ai-setup.js"></script>
+<script src="js/pages/admin-h.js"></script>
+<script src="js/pages/siswa-a.js"></script>
+<script src="js/pages/siswa-b.js"></script>
+<!--PAGES-->
+<script>
+  (function () {
+    Core.Sess.load();
+    Core.Router.start();
+    if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) navigator.serviceWorker.register('sw.js').catch(function () {});
+  })();
+</script>
+</body>
+</html>

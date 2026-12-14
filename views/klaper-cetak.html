@@ -1,0 +1,43 @@
+<style data-view="klaper-cetak">.klaper-paper {
+      background-color: #ffffff;
+      color: #000000;
+      font-family: "Times New Roman", Times, serif;
+    }
+.klaper-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+.klaper-table th,
+    .klaper-table td {
+      border: 1px solid #000000;
+      padding: 2px 4px;
+      font-size: 9px;
+      line-height: 1.2;
+      color: #000000;
+      vertical-align: middle;
+    }
+.klaper-table th {
+      font-weight: 700;
+      text-align: center;
+    }
+.klaper-table td {
+      height: 18px;
+    }
+.book-spine-shadow {
+      background: linear-gradient(90deg, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.02) 40%, rgba(0,0,0,0) 100%);
+    }
+.book-spine-shadow-left {
+      background: linear-gradient(270deg, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.02) 40%, rgba(0,0,0,0) 100%);
+    }</style><main class="flex-1 p-6 space-y-5"><div class="space-y-3"><h1 class="font-headline-lg text-headline-lg text-on-surface">Klaper</h1><div class="flex items-center gap-6 border-b border-outline-variant/60"><a class="pb-2.5 font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface border-b-2 border-transparent transition-colors duration-150" href="#">
+            Pencarian
+          </a><a class="pb-2.5 font-label-lg text-label-lg text-primary border-b-2 border-primary-container transition-colors duration-150" href="#">
+            Cetak Klaper
+          </a></div></div><section class="bg-surface-container-lowest rounded-xl border border-outline-variant/60 shadow-sm p-5"><div class="flex flex-wrap items-end justify-between gap-4"><div class="flex flex-wrap items-end gap-4"><div class="w-56"><label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="angkatan">
+                Angkatan <span class="text-error">*</span></label><select class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-3 py-2 font-body-md text-body-md text-on-surface focus:border-primary-container focus:ring-2 focus:ring-primary-fixed" id="angkatan"><option selected="" value="2026/2027">2026/2027</option><option value="2025/2026">2025/2026</option><option value="2024/2025">2024/2025</option></select></div><div class="w-56"><label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="status">
+                Status (opsional)
+              </label><select class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest px-3 py-2 font-body-md text-body-md text-on-surface focus:border-primary-container focus:ring-2 focus:ring-primary-fixed" id="status"><option selected="" value="semua">Semua Status</option><option value="aktif">Aktif</option><option value="lulus">Lulus</option><option value="mutasi">Mutasi Keluar</option></select></div></div><div class="flex items-center gap-3"><button class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-label-lg text-label-lg hover:bg-surface-container-low transition-colors duration-150" type="button"><span class="material-symbols-outlined text-error">picture_as_pdf</span><span>Unduh PDF</span></button><button class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-label-lg text-label-lg hover:bg-surface-container-low transition-colors duration-150" type="button"><span class="material-symbols-outlined text-primary">description</span><span>Unduh Docs</span></button></div></div></section><section class="bg-surface-container-high rounded-xl p-6 flex flex-col items-center"><div class="w-full max-w-[1220px] overflow-x-auto pb-2"><div class="klaper-paper min-w-[1060px] grid grid-cols-2 shadow-md border border-outline-variant/80 relative"><div class="p-5 pr-4 relative border-r border-outline-variant/50"><div class="book-spine-shadow-left pointer-events-none absolute inset-y-0 right-0 w-6"></div><div class="text-center font-bold text-[12px] tracking-wider mb-3">KLAPPER SISWA</div><table class="klaper-table"><thead><tr><th class="w-[14%]" colspan="2">Nomor</th><th class="w-[15%]" rowspan="2">NISN</th><th class="w-[27%]" rowspan="2">Nama Murid</th><th class="w-[6%]" rowspan="2">L/P</th><th class="w-[38%]" colspan="3">Kelahiran</th></tr><tr><th class="w-[6%]">No. Urut</th><th class="w-[8%]">Induk</th><th class="w-[10%]">Agama</th><th class="w-[14%]">Tempat</th><th class="w-[14%]">Tanggal</th></tr></thead><tbody id="klaper-left-body"><tr><td class="text-center">1</td><td class="text-center">4821</td><td class="text-center">0094827163</td><td>Ahmad Fauzi Ramadhan</td><td class="text-center">L</td><td class="text-center">Islam</td><td>Bangkalan</td><td class="text-center">14-03-2010</td></tr><tr><td class="text-center">2</td><td class="text-center">4822</td><td class="text-center">0095182940</td><td>Aisyah Putri Lestari</td><td class="text-center">P</td><td class="text-center">Islam</td><td>Surabaya</td><td class="text-center">22-07-2010</td></tr><tr><td class="text-center">3</td><td class="text-center">4823</td><td class="text-center">0096391827</td><td>Bagas Pratama Putra</td><td class="text-center">L</td><td class="text-center">Islam</td><td>Kamal</td><td class="text-center">05-11-2009</td></tr><tr><td class="text-center">4</td><td class="text-center">4824</td><td class="text-center">0097412859</td><td>Citra Dewi Anggraini</td><td class="text-center">P</td><td class="text-center">Kristen</td><td>Sidoarjo</td><td class="text-center">19-01-2010</td></tr></tbody></table></div><div class="p-5 pl-4 relative"><div class="book-spine-shadow pointer-events-none absolute inset-y-0 left-0 w-6"></div><div class="text-center font-bold text-[12px] tracking-wider mb-3">KLAPPER SISWA</div><table class="klaper-table"><thead><tr><th class="w-[24%]" rowspan="2">Nama Orang Tua</th><th class="w-[33%]" colspan="3">Tanggal Masuk/Naik ke Kelas</th><th class="w-[21%]" rowspan="2">Tanggal Meninggalkan Sekolah</th><th class="w-[22%]" rowspan="2">Keterangan/Catatan</th></tr><tr><th class="w-[11%]">X</th><th class="w-[11%]">XI</th><th class="w-[11%]">XII</th></tr></thead><tbody id="klaper-right-body"><tr><td>Hendra Wijaya</td><td class="text-center">14-07-2026</td><td class="text-center"></td><td class="text-center"></td><td class="text-center"></td><td>Siswa Baru</td></tr><tr><td>Siti Aminah</td><td class="text-center">14-07-2026</td><td class="text-center"></td><td class="text-center"></td><td class="text-center"></td><td>Siswa Baru</td></tr><tr><td>Slamet Riyadi</td><td class="text-center">14-07-2026</td><td class="text-center"></td><td class="text-center"></td><td class="text-center"></td><td>Siswa Baru</td></tr><tr><td>Yohanes Susanto</td><td class="text-center">14-07-2026</td><td class="text-center"></td><td class="text-center"></td><td class="text-center"></td><td>Siswa Baru</td></tr></tbody></table></div></div></div><div class="w-full max-w-[1220px] mt-4 flex flex-wrap items-center justify-between gap-4"><div class="font-body-sm text-body-sm text-on-surface-variant">
+            F4 landscape • 25 baris per halaman
+          </div><div class="flex items-center gap-2"><button aria-label="Halaman sebelumnya" class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:bg-surface-container-low transition-colors duration-150" type="button"><span class="material-symbols-outlined">chevron_left</span></button><span class="px-3 py-1 rounded-lg bg-surface-container-lowest border border-outline-variant font-label-md text-label-md text-on-surface">
+              Halaman 1 dari 12
+            </span><button aria-label="Halaman berikutnya" class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:bg-surface-container-low transition-colors duration-150" type="button"><span class="material-symbols-outlined">chevron_right</span></button></div></div></section></main>
